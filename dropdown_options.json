@@ -1,0 +1,31 @@
+{
+    "education_levels": [
+        "High School",
+        "Bachelors",
+        "Masters",
+        "PhD"
+    ],
+    "categories": [
+        "IT",
+        "Marketing",
+        "Research",
+        "HR",
+        "Finance",
+        "Product Management",
+        "Operations"
+    ],
+    "locations": [
+        "Bangalore",
+        "Mumbai",
+        "Delhi",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Kolkata",
+        "Ahmedabad"
+    ],
+    "stipend_per_month_min": 5000,
+    "stipend_per_month_max": 60000,
+    "duration_months_min": 1,
+    "duration_months_max": 6
+}

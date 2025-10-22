@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Recommender</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Internship Recommendation System</h1>
+
+        <div class="recommendation-form">
+            <h2>Get Recommendations</h2>
+            <form id="recommendationForm">
+                <div class="form-group">
+                    <label for="education">Education Level:</label>
+                    <select id="education" name="education" required>
+                        <option value="">--Select Education--</option>
+                        <option value="High School">High School</option>
+                        <option value="Bachelor">Bachelor</option>
+                        <option value="Master">Master</option>
+                        <option value="PhD">PhD</option>
+                        <option value="Other">Other (Specify)</option>
+                    </select>
+                    <input type="text" id="customEducation" class="custom-input" placeholder="Enter custom education">
+                </div>
+
+                <div class="form-group">
+                    <label for="skills">Skills:</label>
+                    <select id="skills" name="skills" multiple required>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Data Analysis">Data Analysis</option>
+                        <option value="Machine Learning">Machine Learning</option>
+                        <option value="Other">Other (Specify)</option>
+                    </select>
+                    <input type="text" id="customSkills" class="custom-input" placeholder="Enter custom skills (comma-separated)">
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location:</label>
+                    <select id="location" name="location" required>
+                        <option value="">--Select Location--</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Other">Other (Specify)</option>
+                    </select>
+                    <input type="text" id="customLocation" class="custom-input" placeholder="Enter custom location">
+                </div>
+
+                <button type="submit">Get Recommendations</button>
+            </form>
+        </div>
+
+        <div class="results-area">
+            <h2>Recommended Internships</h2>
+            <div id="internshipResults"></div>
+        </div>
+    </div>
+
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

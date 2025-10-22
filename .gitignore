@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Distributions and packaging
+.Python
+env/
+venv/
+lib/
+lib64/
+include/
+bin/
+share/
+*.egg
+*.whl
+*.zip
+*.tar.gz
+.env
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Database
+*.sqlite3
+
+# Logs
+*.log
+
+# Media files
+media/
+
+# Static files (if collected)
+static_root/

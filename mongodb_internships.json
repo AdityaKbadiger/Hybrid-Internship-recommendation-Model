@@ -1,0 +1,395 @@
+[
+    {
+        "title": "Product Management PM Intern",
+        "company": "MongoDB",
+        "location": "Delhi",
+        "category": "Product Management",
+        "education_level_required": "Masters",
+        "skills_required": [
+            "Market Research",
+            "Scrum",
+            "Product Lifecycle"
+        ],
+        "stipend_per_month": 24000,
+        "duration_months": 1,
+        "start_date": "2025-10-19",
+        "end_date": "2025-11-18",
+        "description": "This is a 1-month Product Management PM Internship at MongoDB located in Delhi. We are looking for candidates with a Masters degree and strong skills in Market Research, Scrum, Product Lifecycle.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Finance PM Intern",
+        "company": "MongoDB",
+        "location": "Pune",
+        "category": "Finance",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Financial Modeling",
+            "Accounting",
+            "Excel",
+            "Investment Analysis",
+            "Data Analysis"
+        ],
+        "stipend_per_month": 11000,
+        "duration_months": 1,
+        "start_date": "2025-11-13",
+        "end_date": "2025-12-13",
+        "description": "This is a 1-month Finance PM Internship at MongoDB located in Pune. We are looking for candidates with a Bachelors degree and strong skills in Financial Modeling, Accounting, Excel, Investment Analysis, Data Analysis.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Research PM Intern",
+        "company": "MongoDB",
+        "location": "Kolkata",
+        "category": "Research",
+        "education_level_required": "Masters",
+        "skills_required": [
+            "Academic Writing",
+            "Statistical Analysis",
+            "Data Science",
+            "Machine Learning",
+            "Deep Learning",
+            "Experiment Design"
+        ],
+        "stipend_per_month": 20000,
+        "duration_months": 3,
+        "start_date": "2025-11-17",
+        "end_date": "2026-02-15",
+        "description": "This is a 3-month Research PM Internship at MongoDB located in Kolkata. We are looking for candidates with a Masters degree and strong skills in Academic Writing, Statistical Analysis, Data Science, Machine Learning, Deep Learning, Experiment Design.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Product Management PM Intern",
+        "company": "MongoDB",
+        "location": "Mumbai",
+        "category": "Product Management",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "UI/UX Principles",
+            "Scrum",
+            "Market Research",
+            "Agile",
+            "Roadmapping",
+            "Product Lifecycle"
+        ],
+        "stipend_per_month": 36000,
+        "duration_months": 2,
+        "start_date": "2025-11-06",
+        "end_date": "2026-01-05",
+        "description": "This is a 2-month Product Management PM Internship at MongoDB located in Mumbai. We are looking for candidates with a PhD degree and strong skills in UI/UX Principles, Scrum, Market Research, Agile, Roadmapping, Product Lifecycle.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "IT PM Intern",
+        "company": "MongoDB",
+        "location": "Kolkata",
+        "category": "IT",
+        "education_level_required": "Masters",
+        "skills_required": [
+            "JavaScript",
+            "Algorithms",
+            "MongoDB",
+            "Cloud Computing"
+        ],
+        "stipend_per_month": 25000,
+        "duration_months": 3,
+        "start_date": "2025-11-19",
+        "end_date": "2026-02-17",
+        "description": "This is a 3-month IT PM Internship at MongoDB located in Kolkata. We are looking for candidates with a Masters degree and strong skills in JavaScript, Algorithms, MongoDB, Cloud Computing.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Finance PM Intern",
+        "company": "MongoDB",
+        "location": "Hyderabad",
+        "category": "Finance",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "Excel",
+            "Data Analysis",
+            "Financial Modeling",
+            "Investment Analysis",
+            "Accounting"
+        ],
+        "stipend_per_month": 58000,
+        "duration_months": 5,
+        "start_date": "2025-10-09",
+        "end_date": "2026-03-08",
+        "description": "This is a 5-month Finance PM Internship at MongoDB located in Hyderabad. We are looking for candidates with a PhD degree and strong skills in Excel, Data Analysis, Financial Modeling, Investment Analysis, Accounting.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "IT PM Intern",
+        "company": "MongoDB",
+        "location": "Bangalore",
+        "category": "IT",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "SQL",
+            "Python",
+            "C++",
+            "Java",
+            "Cloud Computing",
+            "JavaScript"
+        ],
+        "stipend_per_month": 30000,
+        "duration_months": 3,
+        "start_date": "2025-10-08",
+        "end_date": "2026-01-06",
+        "description": "This is a 3-month IT PM Internship at MongoDB located in Bangalore. We are looking for candidates with a PhD degree and strong skills in SQL, Python, C++, Java, Cloud Computing, JavaScript.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Research PM Intern",
+        "company": "MongoDB",
+        "location": "Ahmedabad",
+        "category": "Research",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Statistical Analysis",
+            "Deep Learning",
+            "Academic Writing",
+            "Data Science",
+            "Machine Learning"
+        ],
+        "stipend_per_month": 22000,
+        "duration_months": 2,
+        "start_date": "2025-12-14",
+        "end_date": "2026-02-12",
+        "description": "This is a 2-month Research PM Internship at MongoDB located in Ahmedabad. We are looking for candidates with a Bachelors degree and strong skills in Statistical Analysis, Deep Learning, Academic Writing, Data Science, Machine Learning.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Operations PM Intern",
+        "company": "MongoDB",
+        "location": "Hyderabad",
+        "category": "Operations",
+        "education_level_required": "High School",
+        "skills_required": [
+            "Logistics",
+            "Project Management",
+            "Supply Chain Management"
+        ],
+        "stipend_per_month": 8000,
+        "duration_months": 1,
+        "start_date": "2025-10-21",
+        "end_date": "2025-11-20",
+        "description": "This is a 1-month Operations PM Internship at MongoDB located in Hyderabad. We are looking for candidates with a High School degree and strong skills in Logistics, Project Management, Supply Chain Management.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Research PM Intern",
+        "company": "MongoDB",
+        "location": "Kolkata",
+        "category": "Research",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Machine Learning",
+            "Deep Learning",
+            "Experiment Design",
+            "Data Science",
+            "Academic Writing",
+            "Statistical Analysis"
+        ],
+        "stipend_per_month": 15000,
+        "duration_months": 6,
+        "start_date": "2025-11-13",
+        "end_date": "2026-05-12",
+        "description": "This is a 6-month Research PM Internship at MongoDB located in Kolkata. We are looking for candidates with a Bachelors degree and strong skills in Machine Learning, Deep Learning, Experiment Design, Data Science, Academic Writing, Statistical Analysis.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Marketing PM Intern",
+        "company": "MongoDB",
+        "location": "Kolkata",
+        "category": "Marketing",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "Digital Marketing",
+            "Content Creation",
+            "SEO",
+            "Communication",
+            "Social Media Management"
+        ],
+        "stipend_per_month": 54000,
+        "duration_months": 5,
+        "start_date": "2025-09-28",
+        "end_date": "2026-02-25",
+        "description": "This is a 5-month Marketing PM Internship at MongoDB located in Kolkata. We are looking for candidates with a PhD degree and strong skills in Digital Marketing, Content Creation, SEO, Communication, Social Media Management.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "IT PM Intern",
+        "company": "MongoDB",
+        "location": "Hyderabad",
+        "category": "IT",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Algorithms",
+            "MongoDB",
+            "C++",
+            "Python"
+        ],
+        "stipend_per_month": 14000,
+        "duration_months": 5,
+        "start_date": "2025-12-10",
+        "end_date": "2026-05-09",
+        "description": "This is a 5-month IT PM Internship at MongoDB located in Hyderabad. We are looking for candidates with a Bachelors degree and strong skills in Algorithms, MongoDB, C++, Python.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Operations PM Intern",
+        "company": "MongoDB",
+        "location": "Ahmedabad",
+        "category": "Operations",
+        "education_level_required": "High School",
+        "skills_required": [
+            "Supply Chain Management",
+            "Logistics",
+            "Project Management",
+            "Process Improvement"
+        ],
+        "stipend_per_month": 9000,
+        "duration_months": 3,
+        "start_date": "2025-11-11",
+        "end_date": "2026-02-09",
+        "description": "This is a 3-month Operations PM Internship at MongoDB located in Ahmedabad. We are looking for candidates with a High School degree and strong skills in Supply Chain Management, Logistics, Project Management, Process Improvement.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Marketing PM Intern",
+        "company": "MongoDB",
+        "location": "Chennai",
+        "category": "Marketing",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Digital Marketing",
+            "SEO",
+            "Social Media Management",
+            "Analytics",
+            "Communication",
+            "Content Creation"
+        ],
+        "stipend_per_month": 22000,
+        "duration_months": 4,
+        "start_date": "2025-11-03",
+        "end_date": "2026-03-03",
+        "description": "This is a 4-month Marketing PM Internship at MongoDB located in Chennai. We are looking for candidates with a Bachelors degree and strong skills in Digital Marketing, SEO, Social Media Management, Analytics, Communication, Content Creation.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Operations PM Intern",
+        "company": "MongoDB",
+        "location": "Pune",
+        "category": "Operations",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Process Improvement",
+            "Logistics",
+            "Supply Chain Management",
+            "Project Management"
+        ],
+        "stipend_per_month": 23000,
+        "duration_months": 6,
+        "start_date": "2025-11-07",
+        "end_date": "2026-05-06",
+        "description": "This is a 6-month Operations PM Internship at MongoDB located in Pune. We are looking for candidates with a Bachelors degree and strong skills in Process Improvement, Logistics, Supply Chain Management, Project Management.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Operations PM Intern",
+        "company": "MongoDB",
+        "location": "Bangalore",
+        "category": "Operations",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Project Management",
+            "Logistics",
+            "Process Improvement",
+            "Supply Chain Management"
+        ],
+        "stipend_per_month": 19000,
+        "duration_months": 4,
+        "start_date": "2025-10-02",
+        "end_date": "2026-01-30",
+        "description": "This is a 4-month Operations PM Internship at MongoDB located in Bangalore. We are looking for candidates with a Bachelors degree and strong skills in Project Management, Logistics, Process Improvement, Supply Chain Management.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Finance PM Intern",
+        "company": "MongoDB",
+        "location": "Bangalore",
+        "category": "Finance",
+        "education_level_required": "Bachelors",
+        "skills_required": [
+            "Financial Modeling",
+            "Excel",
+            "Accounting",
+            "Data Analysis",
+            "Investment Analysis"
+        ],
+        "stipend_per_month": 17000,
+        "duration_months": 1,
+        "start_date": "2025-11-18",
+        "end_date": "2025-12-18",
+        "description": "This is a 1-month Finance PM Internship at MongoDB located in Bangalore. We are looking for candidates with a Bachelors degree and strong skills in Financial Modeling, Excel, Accounting, Data Analysis, Investment Analysis.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Operations PM Intern",
+        "company": "MongoDB",
+        "location": "Kolkata",
+        "category": "Operations",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "Logistics",
+            "Process Improvement",
+            "Supply Chain Management",
+            "Project Management"
+        ],
+        "stipend_per_month": 56000,
+        "duration_months": 3,
+        "start_date": "2025-11-24",
+        "end_date": "2026-02-22",
+        "description": "This is a 3-month Operations PM Internship at MongoDB located in Kolkata. We are looking for candidates with a PhD degree and strong skills in Logistics, Process Improvement, Supply Chain Management, Project Management.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "Research PM Intern",
+        "company": "MongoDB",
+        "location": "Chennai",
+        "category": "Research",
+        "education_level_required": "Masters",
+        "skills_required": [
+            "Data Science",
+            "Statistical Analysis",
+            "Machine Learning",
+            "Academic Writing"
+        ],
+        "stipend_per_month": 35000,
+        "duration_months": 3,
+        "start_date": "2025-12-15",
+        "end_date": "2026-03-15",
+        "description": "This is a 3-month Research PM Internship at MongoDB located in Chennai. We are looking for candidates with a Masters degree and strong skills in Data Science, Statistical Analysis, Machine Learning, Academic Writing.",
+        "posted_date": "2025-09-25"
+    },
+    {
+        "title": "HR PM Intern",
+        "company": "MongoDB",
+        "location": "Ahmedabad",
+        "category": "HR",
+        "education_level_required": "PhD",
+        "skills_required": [
+            "HRIS",
+            "Compensation & Benefits",
+            "Onboarding",
+            "Recruitment"
+        ],
+        "stipend_per_month": 56000,
+        "duration_months": 4,
+        "start_date": "2025-10-12",
+        "end_date": "2026-02-09",
+        "description": "This is a 4-month HR PM Internship at MongoDB located in Ahmedabad. We are looking for candidates with a PhD degree and strong skills in HRIS, Compensation & Benefits, Onboarding, Recruitment.",
+        "posted_date": "2025-09-25"
+    }
+]
